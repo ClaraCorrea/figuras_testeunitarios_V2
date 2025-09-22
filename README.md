@@ -1,8 +1,8 @@
 # Projeto figurinhas_testeunitario
 
-Este projeto é uma das atividades executada em aula da UC de Gestão e Qualidade de Software no dia 15/09/2025.
+Este projeto é uma das atividades executadas da UC de Gestão e Qualidade de Software.
 
 ## Escopo
 
-- Programa com funções de calculo de área de Triângulo e retângulos.
+- Programa com funções de calculo de área de Triângulo e retângulos e armazenamento dessas mesmas figuras.
 - Testes com JUnit 5.
